@@ -1,0 +1,29 @@
+.admin-login {
+  min-height: 100vh;
+  background: var(--charcoal);
+  display: flex; align-items: center; justify-content: center;
+  padding: 24px;
+}
+.admin-login-card {
+  background: var(--warm-white);
+  border-radius: 16px;
+  padding: 40px;
+  width: 100%;
+  max-width: 380px;
+  display: flex; flex-direction: column; gap: 24px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+}
+.admin-login-logo {
+  display: flex; align-items: center; gap: 10px;
+  margin-bottom: 8px;
+}
+.admin-login-logo span { font-size: 1.8rem; color: var(--amber); }
+.admin-login-logo h1 { font-size: 1.6rem; }
+
+.admin-hint {
+  font-size: 0.78rem; color: var(--muted); text-align: center;
+}
+.admin-hint code {
+  background: var(--cream); padding: 1px 6px; border-radius: 4px;
+  font-family: monospace; color: var(--brown);
+}

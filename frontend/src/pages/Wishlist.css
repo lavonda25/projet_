@@ -1,0 +1,11 @@
+.wishlist-page { padding: 48px 0 80px; }
+.wishlist-header {
+  display: flex; align-items: baseline; gap: 16px; margin-bottom: 8px;
+}
+.wishlist-header h1 { font-size: 2rem; }
+.wishlist-count { color: var(--muted); font-size: 0.9rem; }
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 20px;
+}
